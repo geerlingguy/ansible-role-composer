@@ -8,6 +8,12 @@
     php_enable_webserver: false
     php_version: '8.2'
 
+    # Needed for composer to install dist zip archives globally (e.g. for
+    # composer_global_packages), in addition to php's default package set.
+    php_packages_extra:
+      - zip
+      - unzip
+
     # Test a global requirement.
     composer_global_packages:
       - name: phpunit/phpunit
